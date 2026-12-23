@@ -35,7 +35,8 @@
   --color-night: oklch(21% 0.065 295);
   --color-ink: oklch(20% 0.060 300);
   --color-ink-2: oklch(30% 0.050 300);
-  --color-accent: oklch(86% 0.18 95);
+  --color-accent: #cfed75;
+  --color-star: #f3e1a5;
   --color-accent-2: #7b679a;
   --color-accent-2-deep: oklch(40% 0.100 300);
   --color-on-accent-2: oklch(98% 0.010 300);
@@ -115,7 +116,7 @@ button, input, select, textarea { font: inherit; }
   justify-content: center;
   gap: var(--space-sm);
   padding-inline: var(--space-md);
-  background: var(--color-accent);
+  background: var(--color-star);
   color: var(--color-accent-ink);
   font-size: var(--text-sm);
   font-weight: 500;
@@ -323,7 +324,7 @@ a:hover { text-decoration-color: var(--color-link); }
 /* Numbers */
 .figures {
   position: relative;
-  background: var(--color-accent);
+  background: var(--color-star);
   color: var(--color-accent-ink);
   border-block: var(--rule-bar) solid var(--color-ink);
   padding-block: var(--space-3xl);
@@ -447,7 +448,7 @@ a:hover { text-decoration-color: var(--color-link); }
 .contact .actions { align-self: start; }
 .contact .contact__art { grid-column: 2; grid-row: 1 / span 3; }
 .contact__art { position: relative; width: min(100%, 22rem); aspect-ratio: 1051 / 1466; margin: 0; justify-self: center; isolation: isolate; }
-.contact__art::before { content: ""; position: absolute; z-index: -1; left: -11%; top: 1%; width: 122%; aspect-ratio: 1; border-radius: 50%; background: var(--color-accent); }
+.contact__art::before { content: ""; position: absolute; z-index: -1; left: -11%; top: 1%; width: 122%; aspect-ratio: 1; border-radius: 50%; background: var(--color-star); }
 .contact__art .buddy { position: absolute; }
 .contact__me { left: 0; top: 2.8%; width: 100%; }
 .contact__solo { left: 55.7%; top: 0; width: 22.5%; transform-origin: 34% 100%; }
